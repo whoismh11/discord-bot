@@ -1,0 +1,13 @@
+# Node
+node_modules/*
+!node_modules/README.md
+!node_modules/node_modules.zip
+
+# Environment
+.env
+.env.*
+
+# OS / Logs
+Thumbs.db
+.DS_Store
+*.log
