@@ -15,3 +15,9 @@ GAMEGG [Discord](https://discord.com) robot (simple).
 
 - To view the bot commands guide, use the `$help` command in Discord.
 - To add, delete or edit bot commands, go to the `commands` folder and edit the commands with Notepad.
+
+## License
+
+Copyright (c) 2022–2026 Mohammad Hadadpour (`whoismh11`).
+
+Licensed under the GNU Affero General Public License v3.0 (GNU AGPLv3). See [LICENSE](LICENSE) for details.

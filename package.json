@@ -1,4 +1,14 @@
 {
+  "name": "gamegg_bot",
+  "version": "1.0.0",
+  "description": "GAMEGG Discord bot",
+  "main": "index.js",
+  "author": "Mohammad Hadadpour <mamad.mh11@gmail.com> (https://mh11.ir)",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whoismh11/discord-bot.git"
+  },
   "dependencies": {
     "discord.js": "^12.5.3"
   }
